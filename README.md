@@ -2,6 +2,12 @@
 
 A one-level Mario game implemented with Godot 4.7. For learning and research purposes only.
 
+## Demo
+
+<video src="docs/demo.mp4" controls width="800"></video>
+
+[Download the demo video](docs/demo.mp4)
+
 ## Running
 
 Open the folder in Godot 4.7 and run the project, or from the project root:
