@@ -1,0 +1,34 @@
+; Engine configuration file.
+
+config_version=5
+
+[application]
+
+config/name="mario-godot"
+config/features=PackedStringArray("4.7", "Mobile")
+config/icon="res://icon.svg"
+run/main_scene="res://scenes/main.tscn"
+
+[autoload]
+
+GameInfo="*res://scripts/core/game_info.gd"
+Gfx="*res://scripts/core/gfx.gd"
+SoundManager="*res://scripts/core/sound_manager.gd"
+
+[display]
+
+window/size/viewport_width=800
+window/size/viewport_height=600
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+
+[physics]
+
+common/physics_ticks_per_second=60
+3d/physics_engine="Jolt Physics"
+
+[rendering]
+
+textures/canvas_textures/default_texture_filter=0
+rendering_device/driver.windows="d3d12"
+renderer/rendering_method="mobile"
